@@ -1,25 +1,25 @@
-# EverPeak Retail Analysis – Sprint 6
+# Movilidad urbana y productividad económica en ciudades de LATAM – Sprint 5
 
-Este repositorio contiene el análisis realizado durante el Sprint 6 del caso **EverPeak–SilverBasket**, enfocado en revisar la calidad de los datos, explorar patrones y tratar valores extremos en órdenes del sector *retail*.
+Este repositorio contiene el análisis realizado durante el Sprint 5 sobre **movilidad urbana y productividad económica en ciudades de LATAM**, enfocado en auditar la calidad de los datos, limpiar formatos y explorar la relación entre el tráfico urbano y los indicadores económicos por ciudad.
 
-El *dataset* `everpeak_retail` incluye 2,000 órdenes de clientes con valores faltantes, *sentinels*, *outliers* y problemas de calidad diseñados para simular datos reales del *retail*.
+El proyecto combina datos de tráfico urbano y métricas económicas a nivel de ciudad para examinar patrones de movilidad y preparar la información para análisis posteriores.
 
-## Contenido del repositorio
+## 📂 Contenido del repositorio
 
 - [`Everpeak Analysis.ipynb`](https://github.com/ginandreams03/Analysis---Everpeak/blob/main/Everpeak%20Analysis.ipynb)
-  - Notebook principal desarrollado en **Jupyter Notebook**, con limpieza de datos, análisis exploratorio (EDA), distribuciones, detección y tratamiento de *outliers* y conclusiones.
+  → Notebook principal desarrollado en **Jupyter Notebook**, con inspección inicial, limpieza de datos, conversión de fechas y tipos numéricos, análisis exploratorio y conclusiones.
 - [`README.md`](https://github.com/ginandreams03/Analysis---Everpeak/blob/main/README.md)
-  - Documentación general del proyecto, contenido del repositorio y pasos para reproducir el análisis.
+  → Documentación general del proyecto, contenido del repositorio y pasos para reproducir el análisis.
 
-## Cómo reproducir el análisis
+## 📘 Cómo reproducir el análisis
 
-1. Abre [`Everpeak Analysis.ipynb`](https://github.com/ginandreams03/Analysis---Everpeak/blob/main/Everpeak%20Analysis.ipynb) en **Jupyter Notebook** (o descarga el repositorio desde **[Analysis---Everpeak](https://github.com/ginandreams03/Analysis---Everpeak)** y ábrelo en tu entorno local).
+1. Abre [`Everpeak Analysis.ipynb`](https://github.com/ginandreams03/Analysis---Everpeak/blob/main/Everpeak%20Analysis.ipynb) en **Jupyter Notebook** (o descarga el repositorio desde **[Analysis---Everpeak](https://github.com/ginandreams03/Analysis---Everpeak/tree/main)** y ábrelo en tu entorno local).
 2. Ejecuta las celdas en orden de arriba hacia abajo.
-3. El notebook carga el *dataset* desde la ruta o enlace configurado en el proyecto antes de ejecutar los pasos de limpieza y análisis.
+3. El notebook carga los datasets desde la ruta o enlace configurado en el proyecto antes de ejecutar los pasos de limpieza y análisis.
 
-## Objetivo del análisis
+## 🧠 Objetivo del análisis
 
-- Identificar problemas de calidad de datos (valores faltantes, *sentinels* y *outliers*).
-- Construir un *pipeline* de limpieza reproducible.
-- Analizar comportamientos, distribuciones y *outliers*.
-- Generar *insights* para el equipo de Estrategia e Integración de EverPeak.
+- Auditar la calidad de los datos y detectar tipos de datos inconsistentes, formatos de texto en métricas numéricas y fechas sin parsear.
+- Construir un flujo de limpieza y preparación reproducible en Python.
+- Explorar la relación entre movilidad urbana y productividad económica en ciudades de LATAM.
+- Generar *insights* claros para respaldar decisiones de análisis, operaciones o estrategia.
