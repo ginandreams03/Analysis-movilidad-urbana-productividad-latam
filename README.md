@@ -1,4 +1,4 @@
-# Movilidad urbana y productividad económica en ciudades de LATAM – Sprint 5
+# Movilidad urbana y productividad económica en ciudades de LATAM 
 
 Este repositorio contiene el análisis realizado durante el Sprint 5 sobre **movilidad urbana y productividad económica en ciudades de LATAM**, enfocado en auditar la calidad de los datos, limpiar formatos y explorar la relación entre el tráfico urbano y los indicadores económicos por ciudad.
 
@@ -7,9 +7,9 @@ El proyecto combina datos de tráfico urbano y métricas económicas a nivel de 
 ## Contenido del repositorio
 
 - [`Movilidad_Urbana_Productividad_LATAM.ipynb`](https://github.com/ginandreams03/Analysis-movilidad-urbana-productividad-latam/blob/main/Movilidad_Urbana_Productividad_LATAM.ipynb)
-  → Notebook principal desarrollado en **Jupyter Notebook**, con inspección inicial, limpieza de datos, conversión de fechas y tipos numéricos, análisis exploratorio y conclusiones.
+  - Notebook principal desarrollado en **Jupyter Notebook**, con inspección inicial, limpieza de datos, conversión de fechas y tipos numéricos, análisis exploratorio y conclusiones.
 - [`README.md`](https://github.com/ginandreams03/Analysis-movilidad-urbana-productividad-latam/blob/main/README.md)
-  → Documentación general del proyecto, contenido del repositorio y pasos para reproducir el análisis.
+  - Documentación general del proyecto, contenido del repositorio y pasos para reproducir el análisis.
 
 ## Cómo reproducir el análisis
 
