@@ -1,4 +1,4 @@
-# Movilidad urbana y productividad económica en ciudades de LATAM – Sprint 5
+# Movilidad urbana y productividad económica en ciudades de LATAM – 
 
 Este repositorio contiene el análisis realizado durante el Sprint 5 sobre **movilidad urbana y productividad económica en ciudades de LATAM**, enfocado en auditar la calidad de los datos, limpiar formatos y explorar la relación entre el tráfico urbano y los indicadores económicos por ciudad.
 
